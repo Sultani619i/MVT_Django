@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 import os
 import sys
-import time as t
+from math import pi
 
 def main():
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "product_system.settings")
